@@ -1,0 +1,60 @@
+{
+  "name": "@kionowo/kumbukumbu-rag-sdk-ts",
+  "version": "0.1.0",
+  "description": "TypeScript client for the Kumbukumbu RAG server: ingestion, search, documents and collections",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "lint": "eslint src",
+    "lint:fix": "eslint src --fix",
+    "prepublishOnly": "npm run lint && npm run test && npm run build",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "kumbukumbu",
+    "rag",
+    "vector-search",
+    "document-ingestion",
+    "api-client",
+    "typescript",
+    "sdk"
+  ],
+  "author": "Kionowo",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kionowo/kumbukumbu-rag-sdk-ts.git"
+  },
+  "homepage": "https://github.com/kionowo/kumbukumbu-rag-sdk-ts#readme",
+  "bugs": {
+    "url": "https://github.com/kionowo/kumbukumbu-rag-sdk-ts/issues"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
+  },
+  "files": [
+    "dist",
+    "NOTICE",
+    "CHANGELOG.md"
+  ],
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/jest": "^29.5.12",
+    "@types/node": "^20.19.43",
+    "@typescript-eslint/eslint-plugin": "^8.79.0",
+    "@typescript-eslint/parser": "^8.79.0",
+    "eslint": "^10.17.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.4.16",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
